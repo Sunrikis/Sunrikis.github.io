@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="zh-CN" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sunrikis 的个人主页：目前主攻大模型研究与实践，保留过往计算机视觉与图像复原论文，也设有独立的游戏、音乐与动漫收藏分馆。">
+  <meta name="theme-color" content="#f5f4ea">
+  <title>Sunrikis · 无意识庭院</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css?v=garden-20261211-mp">
+  <script>
+    try {
+      const theme = localStorage.getItem("theme");
+      if (theme === "dark" || (!theme && matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    } catch {}
+  </script>
+  <script src="js/script.js?v=garden-20261211-mp" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header" id="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="index.html">
+        <img src="assets/favicon.svg" alt="" width="40" height="40">
+        <span>Sunrikis<small>无意识庭院</small></span>
+      </a>
+      <nav aria-label="主导航">
+        <a href="index.html" class="is-active" aria-current="page">首页</a>
+        <a href="research/index.html">研究</a>
+        <a href="interests/index.html">兴趣</a>
+        <a href="notes/index.html">札记</a>
+        <a href="about/index.html">关于</a>
+      </nav>
+      <div class="header-tools">
+        <button id="reading-toggle" type="button" aria-pressed="false" hidden>专注阅读</button>
+        <button id="theme-toggle" type="button" aria-label="切换深色主题" aria-pressed="false" hidden>
+          <span class="theme-symbol" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+    <span class="scroll-progress" id="scroll-progress" aria-hidden="true"></span>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="hero-intro"><span class="intro-spark" aria-hidden="true">✦</span> 你好，我是 Sunrikis</p>
+        <h1 id="hero-title">把复杂的问题<br>想透一点<span>。</span></h1>
+        <p class="hero-description">目前主攻大模型研究与实践，也保留过往视觉工作；<br class="desktop-break">研究之外，这里还分馆收藏了游戏、音乐与动漫。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="research/index.html">
+            <span>进入研究页</span>
+            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4 4l8 8m0 0V6m0 6H6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="text-link hero-secondary" href="interests/index.html">
+            <span>逛逛兴趣分馆</span>
+            <svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/koishi-garden-v2.png" alt="古明地恋戴着缀有黄缎带的黑帽，站在洒满阳光的银杏庭院里" width="1536" height="1024" fetchpriority="high">
+        <div class="hero-petals" aria-hidden="true">
+          <svg class="petal petal-1" viewBox="0 0 32 32"><path d="M16 28c-.6-4.5-.6-7.5 0-11C9 15 4.5 11.5 5 7c4.5-1.5 8 1.5 11 4.8C19 8.5 22.5 5.5 27 7c.5 4.5-4 8-11 10 .6 3.5.6 6.5 0 11Z" fill="currentColor"/></svg>
+          <svg class="petal petal-2" viewBox="0 0 32 32"><path d="M16 28c-.6-4.5-.6-7.5 0-11C9 15 4.5 11.5 5 7c4.5-1.5 8 1.5 11 4.8C19 8.5 22.5 5.5 27 7c.5 4.5-4 8-11 10 .6 3.5.6 6.5 0 11Z" fill="currentColor"/></svg>
+          <svg class="petal petal-3" viewBox="0 0 32 32"><path d="M16 28c-.6-4.5-.6-7.5 0-11C9 15 4.5 11.5 5 7c4.5-1.5 8 1.5 11 4.8C19 8.5 22.5 5.5 27 7c.5 4.5-4 8-11 10 .6 3.5.6 6.5 0 11Z" fill="currentColor"/></svg>
+          <svg class="petal petal-4" viewBox="0 0 32 32"><path d="M16 28c-.6-4.5-.6-7.5 0-11C9 15 4.5 11.5 5 7c4.5-1.5 8 1.5 11 4.8C19 8.5 22.5 5.5 27 7c.5 4.5-4 8-11 10 .6 3.5.6 6.5 0 11Z" fill="currentColor"/></svg>
+          <svg class="petal petal-5" viewBox="0 0 32 32"><path d="M16 28c-.6-4.5-.6-7.5 0-11C9 15 4.5 11.5 5 7c4.5-1.5 8 1.5 11 4.8C19 8.5 22.5 5.5 27 7c.5 4.5-4 8-11 10 .6 3.5.6 6.5 0 11Z" fill="currentColor"/></svg>
+        </div>
+        <figcaption><span class="caption-spark" aria-hidden="true">✧</span> 古明地恋 · 同人插画</figcaption>
+      </figure>
+    </section>
+
+    <section class="page-section" aria-labelledby="portal-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-label" lang="en">Explore</p>
+          <h2 id="portal-title">庭院导览</h2>
+        </div>
+        <a class="text-link overview-link" href="cv.html">
+          <span>可打印概览</span>
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7m0 0H5.5m6 0v6" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="portal-grid">
+        <article class="portal-card">
+          <div class="portal-head">
+            <span class="portal-kicker" lang="en">Research</span>
+            <div class="portal-thumb">
+              <img src="assets/prop-optical-lens.webp" alt="" width="460" height="406" loading="lazy">
+            </div>
+          </div>
+          <h3><a class="portal-title-link" href="research/index.html">研究与论文</a></h3>
+          <p>当前主攻大语言模型与推理实践，同时保留过往发表于 ICIG 2026 的图像复原论文与全天候退化互动示意。</p>
+          <div class="portal-foot">
+            <span class="portal-meta">LLM · ICIG 2026 已发表</span>
+            <a class="text-link" href="research/index.html"><span>前往研究页</span><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+
+        <article class="portal-card">
+          <div class="portal-head">
+            <span class="portal-kicker" lang="en">Interests</span>
+            <div class="portal-thumb is-pixel" data-pixel-hop="true">
+              <img src="assets/koishi-pixel-walk.webp" alt="像素风格的古明地恋提灯漫步" width="405" height="560" loading="lazy">
+            </div>
+          </div>
+          <h3><a class="portal-title-link" href="interests/index.html">兴趣收藏室</a></h3>
+          <p>拆分为游戏、音乐、动漫三个独立分馆，收录 38 项代表收藏，支持按分类筛选并持续记录新入坑的作品。</p>
+          <div class="portal-sublinks">
+            <a href="interests/games/index.html">游戏 (14)</a>
+            <a href="interests/music/index.html">音乐 (12)</a>
+            <a href="interests/anime/index.html">动漫 (12)</a>
+          </div>
+        </article>
+
+        <article class="portal-card">
+          <div class="portal-head">
+            <span class="portal-kicker" lang="en">Notebook</span>
+            <div class="portal-thumb">
+              <img src="assets/prop-garden-notebook.webp" alt="" width="460" height="411" loading="lazy">
+            </div>
+          </div>
+          <h3><a class="portal-title-link" href="notes/index.html">学习札记</a></h3>
+          <p>围绕大模型工程实验、论文阅读取舍与日常灵感，把零散的想法慢慢沉淀成可回看的笔记。</p>
+          <div class="portal-foot">
+            <span class="portal-meta">3 个主题方向</span>
+            <a class="text-link" href="notes/index.html"><span>翻开札记</span><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+
+        <article class="portal-card">
+          <div class="portal-head">
+            <span class="portal-kicker" lang="en">About</span>
+            <div class="portal-thumb">
+              <img src="assets/koishi-exlibris-stamp.webp" alt="" width="560" height="559" loading="lazy">
+            </div>
+          </div>
+          <h3><a class="portal-title-link" href="about/index.html">庭院的主人</a></h3>
+          <p>关于 Sunrikis 与「无意识庭院」的来历，以及站内 6 种不同画风古明地恋插画的完整陈列图鉴。</p>
+          <div class="portal-foot">
+            <span class="portal-meta">自述 · 6 幅画风图鉴</span>
+            <a class="text-link" href="about/index.html"><span>认识主人</span><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="page-section" aria-labelledby="spotlight-title">
+      <div class="section-heading">
+        <div>
+          <p class="section-label" lang="en">Spotlight</p>
+          <h2 id="spotlight-title">近况与分馆直达</h2>
+        </div>
+      </div>
+      <div class="spotlight-grid">
+        <article class="spotlight-research">
+          <p class="focus-badge">当前方向 · 大语言模型与推理实践</p>
+          <h3>现阶段主要围绕大模型（LLM）开展研究与工程探索，关注模型能力边界、推理效率与实际落地；下方也保留了过往计算机视觉与图像复原阶段发表的论文和交互示意。</h3>
+          <div class="spotlight-paper">
+            <p class="paper-status">ICIG 2026 · 已发表</p>
+            <p class="spotlight-paper-title" lang="en"><a class="paper-title-link" href="https://doi.org/10.1007/978-981-92-7192-4_20" target="_blank" rel="noopener noreferrer">All-in-One Adverse Weather Removal via a Unified Latent Conditional Diffusion Model</a></p>
+            <div class="spotlight-actions">
+              <a class="paper-link" href="https://doi.org/10.1007/978-981-92-7192-4_20" target="_blank" rel="noopener noreferrer"><span>阅读论文 · Springer LNCS</span><svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M4.5 11.5l7-7m0 0H5.5m6 0v6" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+              <a class="text-link" href="research/index.html"><span>体验退化对比</span><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </div>
+          </div>
+        </article>
+
+        <div class="channel-stack">
+          <a class="channel-row" href="interests/games/index.html">
+            <div class="channel-thumb">
+              <img src="assets/koishi-pixel-walk.webp" alt="" width="405" height="560" loading="lazy">
+            </div>
+            <div class="channel-copy">
+              <p class="channel-kicker">游戏分馆 · 14 项</p>
+              <h3>从弹幕音游到异想世界</h3>
+              <p>偏爱东方 Project 与《尼尔：机械纪元》的全成就旅程，也常在长线刷图、卡牌对战、银河恶魔城与视觉小说里流连。</p>
+            </div>
+            <span class="channel-go" aria-hidden="true"><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="channel-row" href="interests/music/index.html">
+            <div class="channel-thumb">
+              <img src="assets/prop-third-eye-locket.webp" alt="" width="460" height="454" loading="lazy">
+            </div>
+            <div class="channel-copy">
+              <p class="channel-kicker">音乐分馆 · 12 项</p>
+              <h3>四千首收藏里的声音风景</h3>
+              <p>从东方同人编曲、神椿系虚拟歌手、Vocaloid 经典与新作，到游戏原声与音游电音，写代码与读论文时的常驻背景音轨。</p>
+            </div>
+            <span class="channel-go" aria-hidden="true"><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+          <a class="channel-row" href="interests/anime/index.html">
+            <div class="channel-thumb">
+              <img src="assets/prop-koishi-hat.webp" alt="" width="460" height="366" loading="lazy">
+            </div>
+            <div class="channel-copy">
+              <p class="channel-kicker">动漫分馆 · 12 项</p>
+              <h3>千部起步的全题材杂食视野</h3>
+              <p>日漫与国创来者不拒，千余部追番列表也只是冰山一角。只要故事、氛围或作画打动人，什么题材都会看。</p>
+            </div>
+            <span class="channel-go" aria-hidden="true"><svg class="btn-arrow" width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8h9m0 0L8.75 4.25M12.5 8l-3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="shell site-footer">
+    <span class="footer-brand"><span class="footer-spark" aria-hidden="true">✦</span> © <span id="year">2026</span> Sunrikis · 无意识庭院</span>
+    <div class="footer-links">
+      <a class="text-link" href="cv.html">主题概览</a>
+      <a class="text-link back-top" href="#top" id="back-to-top">
+        <span>回到页首</span>
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 12.5v-9m0 0L4.25 7.25M8 3.5l3.75 3.75" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+</body>
+</html>
